@@ -1,0 +1,13 @@
+*.o
+*.obj
+
+hash
+*.exe
+*.out
+
+build/
+*.d
+
+*.tmp
+*.swp
+*~
